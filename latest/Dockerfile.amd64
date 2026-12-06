@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/ubuntu:22.04-amd64@sha256:9e385f15e201911432838ad48fa2598a16c232f02ef9f7dc9a94dbe356674ec4
+FROM ghcr.io/dockhippie/ubuntu:22.04-amd64@sha256:c610f101c04199fcd7fd3294ca2612d6a4b10c9db51f2da89b32074c28e857e5
 
 WORKDIR /var/lib/steam
 
